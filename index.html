@@ -3,13 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>IoT Product Manager Portfolio</title>
+  <title>Alex Morgan - IoT Product Manager</title>
+  <meta name="description" content="Portfolio of Alex Morgan, IoT Product Manager showcasing connected products, skills, and contact info.">
+  <meta name="author" content="Alex Morgan">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
   <style>
     body {
       font-family: Arial, sans-serif;
       margin: 0;
       background-color: #f4f4f4;
       color: #333;
+      font-size: 16px;
+      line-height: 1.6;
     }
 
     header {
@@ -29,6 +34,14 @@
       color: white;
       margin: 0 15px;
       text-decoration: none;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #0d6efd;
+      background-color: white;
+      padding: 5px 10px;
+      border-radius: 5px;
     }
 
     section {
@@ -60,17 +73,32 @@
       list-style-type: square;
       padding-left: 20px;
     }
+
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+
+      section {
+        padding: 20px 15px;
+      }
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
   </style>
 </head>
 <body>
 
   <header>
-    <h1>Your Name</h1>
+    <h1>Alex Morgan</h1>
     <p>IoT Product Manager | Bridging Hardware & Software</p>
   </header>
 
-  <nav>
-    <a href="#about">About</a>
+  <nav aria-label="Main navigation">
+    <a href="#about" class="active">About</a>
     <a href="#products">Products</a>
     <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
@@ -79,8 +107,8 @@
   <section id="about">
     <h2>About Me</h2>
     <p>
-      I'm an IoT Product Manager with a passion for developing connected devices that solve real-world problems.
-      With a background in both hardware systems and cloud-based platforms, I lead cross-functional teams to bring innovative products from concept to launch.
+      I'm Alex Morgan, an experienced IoT Product Manager with over 8 years in designing, building, and launching connected devices.
+      I specialize in translating complex hardware-software ecosystems into seamless user experiences and drive innovation from concept to production.
     </p>
   </section>
 
@@ -90,21 +118,21 @@
     <div class="product">
       <h3>Smart Home Hub</h3>
       <p>
-        A central controller for managing smart lights, thermostats, and sensors. Integrated with Alexa, Google Home, and a custom app.
+        A unified control center for smart devices like lights, thermostats, and security cameras. Seamlessly integrated with Alexa, Google Assistant, and a custom mobile app for real-time control and automation.
       </p>
     </div>
 
     <div class="product">
-      <h3>Industrial Sensor Suite</h3>
+      <h3>EdgeSense Industrial Monitor</h3>
       <p>
-        An IoT platform for real-time temperature, humidity, and vibration monitoring in manufacturing facilities. Features edge computing and MQTT-based communication.
+        An industrial IoT sensor platform for real-time monitoring of temperature, humidity, and machine vibration. Features edge analytics and MQTT-based cloud sync for predictive maintenance.
       </p>
     </div>
 
     <div class="product">
-      <h3>Connected Wearable for Healthcare</h3>
+      <h3>CareTrack Wearable</h3>
       <p>
-        A wearable device for patient monitoring that tracks vital signs and syncs data to cloud dashboards used by clinicians.
+        A healthcare-focused wearable device that tracks heart rate, oxygen levels, and patient motion. Data is securely synced to a HIPAA-compliant cloud dashboard for clinicians.
       </p>
     </div>
   </section>
@@ -113,22 +141,22 @@
     <h2>Skills & Tools</h2>
     <ul>
       <li>Product Lifecycle Management</li>
-      <li>Agile & Scrum Methodologies</li>
-      <li>IoT Protocols (MQTT, CoAP, BLE)</li>
-      <li>Hardware Prototyping & Testing</li>
-      <li>Cloud Platforms (AWS IoT, Azure IoT Hub)</li>
-      <li>Team Leadership & Roadmapping</li>
+      <li>Agile & Scrum Practices</li>
+      <li>IoT Protocols: MQTT, CoAP, BLE</li>
+      <li>Hardware Prototyping & Field Testing</li>
+      <li>Cloud Services: AWS IoT, Azure IoT Hub</li>
+      <li>Cross-functional Team Leadership</li>
     </ul>
   </section>
 
   <section id="contact">
     <h2>Contact Me</h2>
-    <p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
-    <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
+    <p>Email: <a href="mailto:alex.morgan@example.com" target="_blank">alex.morgan@example.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/alexmorgan-iot" target="_blank">linkedin.com/in/alexmorgan-iot</a></p>
   </section>
 
   <footer>
-    <p>&copy; 2025 Your Name | IoT Product Manager</p>
+    <p>&copy; 2025 Alex Morgan | IoT Product Manager</p>
   </footer>
 
 </body>
